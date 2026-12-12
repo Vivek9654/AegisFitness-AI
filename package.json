@@ -1,0 +1,22 @@
+{
+  "name": "aegisfit-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AegisFit AI B.Tech Major Project",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c blue,green \"pnpm run dev:server\" \"pnpm run dev:client\"",
+    "dev:server": "pnpm --filter @aegisfit/server dev",
+    "dev:client": "pnpm --filter @aegisfit/client dev",
+    "build": "pnpm --filter @aegisfit/client build",
+    "start": "pnpm --filter @aegisfit/server start",
+    "seed": "pnpm --filter @aegisfit/server seed",
+    "test:server": "pnpm --filter @aegisfit/server test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "@aegisfit/server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "start:test-api": "node src/scripts/startTestApi.js",
+    "seed": "node src/scripts/seed.js",
+    "test": "node --test",
+    "test:phase6:integration": "node src/scripts/runDatabaseIntegrationTests.js 6",
+    "test:phase7:integration": "node src/scripts/runDatabaseIntegrationTests.js 7",
+    "test:phase8:integration": "node src/scripts/runDatabaseIntegrationTests.js 8",
+    "test:phase9:integration": "node src/scripts/runDatabaseIntegrationTests.js 9",
+    "test:phase10:integration": "node src/scripts/runDatabaseIntegrationTests.js 10",
+    "test:phase11:integration": "node src/scripts/runDatabaseIntegrationTests.js 11"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0",
+    "zod": "^4.1.5"
+  }
+}

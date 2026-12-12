@@ -1,0 +1,2 @@
+# AegisFit-AI
+AegisFit AI is an AI-powered fitness and nutrition management system built to provide personalized workout and diet recommendations. It includes injury-aware fitness planning, workout tracking, progress monitoring, and AI-based exercise posture analysis using MediaPipe. The project uses React.js, Node.js, Express.js, and MongoDB to deliver an integrated fitness management experience.

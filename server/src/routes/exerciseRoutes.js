@@ -1,0 +1,10 @@
+import { Router } from 'express';
+import { getExerciseByKey, getExercises } from '../controllers/exerciseController.js';
+import { authenticate } from '../middleware/authenticate.js';
+import { validateRequest } from '../middleware/validateRequest.js';
+import { exerciseKeySchema, exerciseListQuerySchema } from '../validators/requestSchemas.js';
+const router = Router();
+router.use(authenticate);
+router.get('/', validateRequest(exerciseListQuerySchema, 'query'), getExercises);
+router.get('/:exerciseKey', validateRequest(exerciseKeySchema, 'params'), getExerciseByKey);
+export default router;

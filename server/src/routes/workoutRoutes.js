@@ -1,0 +1,11 @@
+import { Router } from 'express';
+import { createWorkout, getWorkoutById, getWorkoutHistory } from '../controllers/workoutController.js';
+import { authenticate } from '../middleware/authenticate.js';
+import { validateRequest } from '../middleware/validateRequest.js';
+import { workoutGenerateSchema, workoutListQuerySchema, workoutParamsSchema } from '../validators/requestSchemas.js';
+const router = Router();
+router.use(authenticate);
+router.post('/generate', validateRequest(workoutGenerateSchema), createWorkout);
+router.get('/', validateRequest(workoutListQuerySchema, 'query'), getWorkoutHistory);
+router.get('/:workoutId', validateRequest(workoutParamsSchema, 'params'), getWorkoutById);
+export default router;

@@ -1,0 +1,512 @@
+[
+  {
+    "slug": "oats-porridge",
+    "name": "Oats Porridge",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "breakfast"
+    ],
+    "description": "Oats cooked with water or a preferred milk alternative.",
+    "foodCategory": "prepared-dish"
+  },
+  {
+    "slug": "poha",
+    "name": "Vegetable Poha",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "description": "Flattened rice prepared with vegetables and common seasonings.",
+    "foodCategory": "prepared-dish"
+  },
+  {
+    "slug": "idli-sambar",
+    "name": "Idli with Sambar",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "breakfast",
+      "lunch"
+    ],
+    "description": "Steamed rice-lentil cakes served with lentil and vegetable sambar.",
+    "foodCategory": "prepared-dish"
+  },
+  {
+    "slug": "besan-chilla",
+    "name": "Besan Chilla",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "description": "Savory gram-flour pancake with optional vegetables.",
+    "foodCategory": "prepared-dish"
+  },
+  {
+    "slug": "dal-rice",
+    "name": "Dal with Rice",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "description": "Lentil preparation served with rice.",
+    "foodCategory": "prepared-dish"
+  },
+  {
+    "slug": "rajma-rice",
+    "name": "Rajma with Rice",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "description": "Kidney bean curry served with rice.",
+    "foodCategory": "prepared-dish"
+  },
+  {
+    "slug": "chole-roti",
+    "name": "Chole with Roti",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "description": "Chickpea curry served with roti.",
+    "foodCategory": "prepared-dish"
+  },
+  {
+    "slug": "vegetable-khichdi",
+    "name": "Vegetable Khichdi",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "description": "Rice and lentils cooked with vegetables.",
+    "foodCategory": "prepared-dish"
+  },
+  {
+    "slug": "curd-rice",
+    "name": "Curd Rice",
+    "dietTypes": [
+      "vegetarian"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "description": "Rice mixed with curd; contains dairy.",
+    "foodCategory": "prepared-dish",
+    "allergens": [
+      "milk"
+    ],
+    "allergenDataStatus": "partial"
+  },
+  {
+    "slug": "paneer-bhurji-roti",
+    "name": "Paneer Bhurji with Roti",
+    "dietTypes": [
+      "vegetarian"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "description": "Paneer preparation served with roti; contains dairy.",
+    "foodCategory": "prepared-dish",
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "allergenDataStatus": "partial"
+  },
+  {
+    "slug": "sprouted-moong-salad",
+    "name": "Sprouted Moong Salad",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "snack",
+      "lunch"
+    ],
+    "description": "Moong sprouts with vegetables and optional lemon.",
+    "foodCategory": "prepared-dish"
+  },
+  {
+    "slug": "roasted-chana",
+    "name": "Roasted Chana",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "snack"
+    ],
+    "description": "Roasted chickpeas served as a snack.",
+    "foodCategory": "prepared-dish"
+  },
+  {
+    "slug": "fruit-and-nuts",
+    "name": "Seasonal Fruit with Nuts",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "snack",
+      "breakfast"
+    ],
+    "description": "Seasonal fruit with a small portion of nuts, if suitable for the user.",
+    "foodCategory": "prepared-dish",
+    "allergens": [
+      "nuts-unspecified"
+    ],
+    "allergenDataStatus": "partial"
+  },
+  {
+    "slug": "vegetable-upma",
+    "name": "Vegetable Upma",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "description": "Semolina cooked with vegetables; can be prepared with a preferred cooking fat.",
+    "foodCategory": "prepared-dish"
+  },
+  {
+    "slug": "egg-curry-rice",
+    "name": "Egg Curry with Rice",
+    "dietTypes": [
+      "non-vegetarian"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "description": "Egg curry served with rice.",
+    "foodCategory": "prepared-dish",
+    "allergens": [
+      "egg"
+    ],
+    "allergenDataStatus": "partial"
+  },
+  {
+    "slug": "chicken-curry-roti",
+    "name": "Chicken Curry with Roti",
+    "dietTypes": [
+      "non-vegetarian"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "description": "Chicken curry served with roti.",
+    "foodCategory": "prepared-dish",
+    "allergens": [
+      "wheat"
+    ],
+    "allergenDataStatus": "partial"
+  },
+  {
+    "slug": "fish-curry-rice",
+    "name": "Fish Curry with Rice",
+    "dietTypes": [
+      "non-vegetarian"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "description": "Fish curry served with rice.",
+    "foodCategory": "prepared-dish",
+    "allergens": [
+      "fish"
+    ],
+    "allergenDataStatus": "partial"
+  },
+  {
+    "slug": "wheat-atta-raw",
+    "name": "Wheat Atta (Whole Wheat Flour)",
+    "foodCategory": "cereal",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "cuisine": "Indian",
+    "description": "Dry/raw ingredient; weigh before cooking. Nutritional composition is based on the cited IFCT food entry, not a prepared recipe.",
+    "nutrition": {
+      "source": "ICMR-NIN, Indian Food Composition Tables 2017, Table 1; values per 100 g edible portion. Energy converted from kJ to kcal using 4.184 kJ/kcal. https://www.nin.res.in/ebooks/IFCT2017.pdf Food code A019.",
+      "caloriesKcal": 320.27,
+      "proteinGrams": 10.57,
+      "carbohydrateGrams": 64.17,
+      "fatGrams": 1.53,
+      "servingDescription": "Per 100 g dry/raw edible portion (IFCT 2017 A019).",
+      "servingSizeGrams": 100,
+      "status": "source-backed",
+      "provenance": {
+        "publisher": "ICMR-NIN",
+        "title": "Indian Food Composition Tables 2017",
+        "url": "https://www.nin.res.in/ebooks/IFCT2017.pdf",
+        "table": "Table 1",
+        "entryCode": "A019"
+      }
+    },
+    "allergens": [
+      "wheat"
+    ],
+    "allergenDataStatus": "partial",
+    "substitutionGroup": "dry-cereal"
+  },
+  {
+    "slug": "semolina-raw",
+    "name": "Semolina (Sooji), Dry",
+    "foodCategory": "cereal",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "cuisine": "Indian",
+    "description": "Dry/raw ingredient; weigh before cooking. Nutritional composition is based on the cited IFCT food entry, not a prepared recipe.",
+    "nutrition": {
+      "source": "ICMR-NIN, Indian Food Composition Tables 2017, Table 1; values per 100 g edible portion. Energy converted from kJ to kcal using 4.184 kJ/kcal. https://www.nin.res.in/ebooks/IFCT2017.pdf Food code A022.",
+      "caloriesKcal": 333.65,
+      "proteinGrams": 11.38,
+      "carbohydrateGrams": 68.43,
+      "fatGrams": 0.74,
+      "servingDescription": "Per 100 g dry/raw edible portion (IFCT 2017 A022).",
+      "servingSizeGrams": 100,
+      "status": "source-backed",
+      "provenance": {
+        "publisher": "ICMR-NIN",
+        "title": "Indian Food Composition Tables 2017",
+        "url": "https://www.nin.res.in/ebooks/IFCT2017.pdf",
+        "table": "Table 1",
+        "entryCode": "A022"
+      }
+    },
+    "allergens": [
+      "wheat"
+    ],
+    "allergenDataStatus": "partial",
+    "substitutionGroup": "dry-cereal"
+  },
+  {
+    "slug": "poha-rice-flakes-dry",
+    "name": "Rice Flakes (Poha), Dry",
+    "foodCategory": "cereal",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "cuisine": "Indian",
+    "description": "Dry/raw ingredient; weigh before cooking. Nutritional composition is based on the cited IFCT food entry, not a prepared recipe.",
+    "nutrition": {
+      "source": "ICMR-NIN, Indian Food Composition Tables 2017, Table 1; values per 100 g edible portion. Energy converted from kJ to kcal using 4.184 kJ/kcal. https://www.nin.res.in/ebooks/IFCT2017.pdf Food code A011.",
+      "caloriesKcal": 353.73,
+      "proteinGrams": 7.44,
+      "carbohydrateGrams": 76.75,
+      "fatGrams": 1.14,
+      "servingDescription": "Per 100 g dry/raw edible portion (IFCT 2017 A011).",
+      "servingSizeGrams": 100,
+      "status": "source-backed",
+      "provenance": {
+        "publisher": "ICMR-NIN",
+        "title": "Indian Food Composition Tables 2017",
+        "url": "https://www.nin.res.in/ebooks/IFCT2017.pdf",
+        "table": "Table 1",
+        "entryCode": "A011"
+      }
+    },
+    "allergens": [],
+    "allergenDataStatus": "partial",
+    "substitutionGroup": "dry-cereal"
+  },
+  {
+    "slug": "rice-milled-raw",
+    "name": "Milled Rice, Raw",
+    "foodCategory": "cereal",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "cuisine": "Indian",
+    "description": "Dry/raw ingredient; weigh before cooking. Nutritional composition is based on the cited IFCT food entry, not a prepared recipe.",
+    "nutrition": {
+      "source": "ICMR-NIN, Indian Food Composition Tables 2017, Table 1; values per 100 g edible portion. Energy converted from kJ to kcal using 4.184 kJ/kcal. https://www.nin.res.in/ebooks/IFCT2017.pdf Food code A015.",
+      "caloriesKcal": 356.36,
+      "proteinGrams": 7.94,
+      "carbohydrateGrams": 78.24,
+      "fatGrams": 0.52,
+      "servingDescription": "Per 100 g dry/raw edible portion (IFCT 2017 A015).",
+      "servingSizeGrams": 100,
+      "status": "source-backed",
+      "provenance": {
+        "publisher": "ICMR-NIN",
+        "title": "Indian Food Composition Tables 2017",
+        "url": "https://www.nin.res.in/ebooks/IFCT2017.pdf",
+        "table": "Table 1",
+        "entryCode": "A015"
+      }
+    },
+    "allergens": [],
+    "allergenDataStatus": "partial",
+    "substitutionGroup": "dry-cereal"
+  },
+  {
+    "slug": "bengal-gram-dal-dry",
+    "name": "Bengal Gram Dal, Dry",
+    "foodCategory": "pulse",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "cuisine": "Indian",
+    "description": "Dry/raw ingredient; weigh before cooking. Nutritional composition is based on the cited IFCT food entry, not a prepared recipe.",
+    "nutrition": {
+      "source": "ICMR-NIN, Indian Food Composition Tables 2017, Table 1; values per 100 g edible portion. Energy converted from kJ to kcal using 4.184 kJ/kcal. https://www.nin.res.in/ebooks/IFCT2017.pdf Food code B001.",
+      "caloriesKcal": 329.11,
+      "proteinGrams": 21.55,
+      "carbohydrateGrams": 46.72,
+      "fatGrams": 5.31,
+      "servingDescription": "Per 100 g dry/raw edible portion (IFCT 2017 B001).",
+      "servingSizeGrams": 100,
+      "status": "source-backed",
+      "provenance": {
+        "publisher": "ICMR-NIN",
+        "title": "Indian Food Composition Tables 2017",
+        "url": "https://www.nin.res.in/ebooks/IFCT2017.pdf",
+        "table": "Table 1",
+        "entryCode": "B001"
+      }
+    },
+    "allergens": [],
+    "allergenDataStatus": "partial",
+    "substitutionGroup": "dry-pulse"
+  },
+  {
+    "slug": "green-gram-dal-dry",
+    "name": "Green Gram Dal, Dry",
+    "foodCategory": "pulse",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "breakfast",
+      "lunch",
+      "snack",
+      "dinner"
+    ],
+    "cuisine": "Indian",
+    "description": "Dry/raw ingredient; weigh before cooking. Nutritional composition is based on the cited IFCT food entry, not a prepared recipe.",
+    "nutrition": {
+      "source": "ICMR-NIN, Indian Food Composition Tables 2017, Table 1; values per 100 g edible portion. Energy converted from kJ to kcal using 4.184 kJ/kcal. https://www.nin.res.in/ebooks/IFCT2017.pdf Food code B010.",
+      "caloriesKcal": 325.77,
+      "proteinGrams": 23.88,
+      "carbohydrateGrams": 52.59,
+      "fatGrams": 1.35,
+      "servingDescription": "Per 100 g dry/raw edible portion (IFCT 2017 B010).",
+      "servingSizeGrams": 100,
+      "status": "source-backed",
+      "provenance": {
+        "publisher": "ICMR-NIN",
+        "title": "Indian Food Composition Tables 2017",
+        "url": "https://www.nin.res.in/ebooks/IFCT2017.pdf",
+        "table": "Table 1",
+        "entryCode": "B010"
+      }
+    },
+    "allergens": [],
+    "allergenDataStatus": "partial",
+    "substitutionGroup": "dry-pulse"
+  },
+  {
+    "slug": "lentil-dal-dry",
+    "name": "Lentil Dal, Dry",
+    "foodCategory": "pulse",
+    "dietTypes": [
+      "vegetarian",
+      "vegan"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "cuisine": "Indian",
+    "description": "Dry/raw ingredient; weigh before cooking. Nutritional composition is based on the cited IFCT food entry, not a prepared recipe.",
+    "nutrition": {
+      "source": "ICMR-NIN, Indian Food Composition Tables 2017, Table 1; values per 100 g edible portion. Energy converted from kJ to kcal using 4.184 kJ/kcal. https://www.nin.res.in/ebooks/IFCT2017.pdf Food code B013.",
+      "caloriesKcal": 322.42,
+      "proteinGrams": 24.35,
+      "carbohydrateGrams": 52.53,
+      "fatGrams": 0.75,
+      "servingDescription": "Per 100 g dry/raw edible portion (IFCT 2017 B013).",
+      "servingSizeGrams": 100,
+      "status": "source-backed",
+      "provenance": {
+        "publisher": "ICMR-NIN",
+        "title": "Indian Food Composition Tables 2017",
+        "url": "https://www.nin.res.in/ebooks/IFCT2017.pdf",
+        "table": "Table 1",
+        "entryCode": "B013"
+      }
+    },
+    "allergens": [],
+    "allergenDataStatus": "partial",
+    "substitutionGroup": "dry-pulse"
+  }
+]

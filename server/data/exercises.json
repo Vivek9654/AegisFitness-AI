@@ -1,0 +1,502 @@
+[
+  {
+    "slug": "bodyweight-squat",
+    "name": "Bodyweight Squat",
+    "difficulty": "beginner",
+    "muscleGroup": "lower body",
+    "activityTypes": [
+      "gym",
+      "cricket",
+      "football",
+      "basketball",
+      "badminton",
+      "tennis",
+      "martial-arts"
+    ],
+    "goals": [
+      "general fitness",
+      "strength",
+      "weight management"
+    ],
+    "equipment": [],
+    "skillLevels": [
+      "beginner",
+      "intermediate"
+    ],
+    "contraindications": [
+      "avoid-knee-flexion"
+    ],
+    "instructions": "Perform only within a comfortable range and stop if you experience pain.",
+    "category": "strength",
+    "estimatedMinutes": 7
+  },
+  {
+    "slug": "chair-sit-to-stand",
+    "name": "Chair Sit-to-Stand",
+    "difficulty": "beginner",
+    "muscleGroup": "lower body",
+    "activityTypes": [
+      "gym",
+      "yoga",
+      "cycling"
+    ],
+    "goals": [
+      "general fitness",
+      "strength"
+    ],
+    "equipment": [
+      "chair"
+    ],
+    "skillLevels": [
+      "beginner"
+    ],
+    "contraindications": [],
+    "instructions": "Use a stable chair and controlled movement. Stop if you experience pain.",
+    "category": "strength",
+    "estimatedMinutes": 6
+  },
+  {
+    "slug": "glute-bridge",
+    "name": "Glute Bridge",
+    "difficulty": "beginner",
+    "muscleGroup": "glutes",
+    "activityTypes": [
+      "gym",
+      "yoga",
+      "cycling"
+    ],
+    "goals": [
+      "general fitness",
+      "strength"
+    ],
+    "equipment": [],
+    "skillLevels": [
+      "beginner",
+      "intermediate"
+    ],
+    "contraindications": [
+      "avoid-spinal-flexion"
+    ],
+    "instructions": "Move smoothly through a comfortable range and stop if you experience pain.",
+    "category": "strength",
+    "estimatedMinutes": 6
+  },
+  {
+    "slug": "wall-push-up",
+    "name": "Wall Push-up",
+    "difficulty": "beginner",
+    "muscleGroup": "chest",
+    "activityTypes": [
+      "gym",
+      "yoga",
+      "badminton",
+      "tennis"
+    ],
+    "goals": [
+      "general fitness",
+      "strength"
+    ],
+    "equipment": [],
+    "skillLevels": [
+      "beginner"
+    ],
+    "contraindications": [
+      "avoid-wrist-extension"
+    ],
+    "instructions": "Keep the body aligned and use a comfortable hand position. Stop if you experience pain.",
+    "category": "strength",
+    "estimatedMinutes": 6
+  },
+  {
+    "slug": "incline-push-up",
+    "name": "Incline Push-up",
+    "difficulty": "beginner",
+    "muscleGroup": "chest",
+    "activityTypes": [
+      "gym",
+      "cricket",
+      "football",
+      "basketball"
+    ],
+    "goals": [
+      "strength",
+      "general fitness"
+    ],
+    "equipment": [
+      "stable elevated surface"
+    ],
+    "skillLevels": [
+      "beginner",
+      "intermediate"
+    ],
+    "contraindications": [
+      "avoid-wrist-extension"
+    ],
+    "instructions": "Use a stable surface and controlled repetitions; stop if you experience pain.",
+    "category": "strength",
+    "estimatedMinutes": 6
+  },
+  {
+    "slug": "resistance-band-row",
+    "name": "Resistance Band Row",
+    "difficulty": "beginner",
+    "muscleGroup": "upper back",
+    "activityTypes": [
+      "gym",
+      "cricket",
+      "badminton",
+      "tennis",
+      "swimming"
+    ],
+    "goals": [
+      "strength",
+      "general fitness"
+    ],
+    "equipment": [
+      "resistance band"
+    ],
+    "skillLevels": [
+      "beginner",
+      "intermediate"
+    ],
+    "contraindications": [],
+    "instructions": "Anchor the band securely and keep the movement controlled.",
+    "category": "strength",
+    "estimatedMinutes": 7
+  },
+  {
+    "slug": "band-external-rotation",
+    "name": "Band External Rotation",
+    "difficulty": "beginner",
+    "muscleGroup": "shoulders",
+    "activityTypes": [
+      "gym",
+      "badminton",
+      "tennis",
+      "swimming"
+    ],
+    "goals": [
+      "general fitness",
+      "mobility"
+    ],
+    "equipment": [
+      "resistance band"
+    ],
+    "skillLevels": [
+      "beginner"
+    ],
+    "contraindications": [
+      "avoid-overhead-movement"
+    ],
+    "instructions": "Use very light resistance and a comfortable range; stop if you experience pain.",
+    "category": "mobility",
+    "estimatedMinutes": 6
+  },
+  {
+    "slug": "standing-calf-raise",
+    "name": "Standing Calf Raise",
+    "difficulty": "beginner",
+    "muscleGroup": "calves",
+    "activityTypes": [
+      "running",
+      "cycling",
+      "football",
+      "basketball"
+    ],
+    "goals": [
+      "general fitness",
+      "strength"
+    ],
+    "equipment": [],
+    "skillLevels": [
+      "beginner",
+      "intermediate"
+    ],
+    "contraindications": [],
+    "instructions": "Use support if needed and move through a comfortable range.",
+    "category": "strength",
+    "estimatedMinutes": 6
+  },
+  {
+    "slug": "march-in-place",
+    "name": "March in Place",
+    "difficulty": "beginner",
+    "muscleGroup": "cardiovascular",
+    "activityTypes": [
+      "running",
+      "gym",
+      "yoga",
+      "cricket"
+    ],
+    "goals": [
+      "general fitness",
+      "weight management"
+    ],
+    "equipment": [],
+    "skillLevels": [
+      "beginner"
+    ],
+    "contraindications": [],
+    "instructions": "Choose a pace and range that feel comfortable; stop if you feel unwell.",
+    "category": "cardio",
+    "estimatedMinutes": 6
+  },
+  {
+    "slug": "brisk-walk",
+    "name": "Brisk Walk",
+    "difficulty": "beginner",
+    "muscleGroup": "cardiovascular",
+    "activityTypes": [
+      "running",
+      "cycling",
+      "gym"
+    ],
+    "goals": [
+      "general fitness",
+      "weight management"
+    ],
+    "equipment": [],
+    "skillLevels": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "contraindications": [],
+    "instructions": "Select a comfortable route and pace suited to your current ability.",
+    "category": "cardio",
+    "estimatedMinutes": 10
+  },
+  {
+    "slug": "dead-bug",
+    "name": "Dead Bug",
+    "difficulty": "beginner",
+    "muscleGroup": "core",
+    "activityTypes": [
+      "gym",
+      "yoga",
+      "martial-arts"
+    ],
+    "goals": [
+      "general fitness",
+      "strength"
+    ],
+    "equipment": [],
+    "skillLevels": [
+      "beginner",
+      "intermediate"
+    ],
+    "contraindications": [
+      "avoid-spinal-flexion"
+    ],
+    "instructions": "Keep the movement controlled and within a comfortable range.",
+    "category": "core",
+    "estimatedMinutes": 6
+  },
+  {
+    "slug": "bird-dog",
+    "name": "Bird Dog",
+    "difficulty": "beginner",
+    "muscleGroup": "core",
+    "activityTypes": [
+      "gym",
+      "yoga",
+      "martial-arts"
+    ],
+    "goals": [
+      "general fitness",
+      "balance"
+    ],
+    "equipment": [],
+    "skillLevels": [
+      "beginner",
+      "intermediate"
+    ],
+    "contraindications": [
+      "avoid-wrist-extension"
+    ],
+    "instructions": "Move slowly, using a comfortable range and stable support.",
+    "category": "core",
+    "estimatedMinutes": 6
+  },
+  {
+    "slug": "yoga-cat-cow",
+    "name": "Cat-Cow Movement",
+    "difficulty": "beginner",
+    "muscleGroup": "mobility",
+    "activityTypes": [
+      "yoga"
+    ],
+    "goals": [
+      "mobility",
+      "general fitness"
+    ],
+    "equipment": [],
+    "skillLevels": [
+      "beginner"
+    ],
+    "contraindications": [
+      "avoid-spinal-flexion"
+    ],
+    "instructions": "Move gently and only within a comfortable range; do not force the movement.",
+    "category": "mobility",
+    "estimatedMinutes": 6
+  },
+  {
+    "slug": "seated-march",
+    "name": "Seated March",
+    "difficulty": "beginner",
+    "muscleGroup": "cardiovascular",
+    "activityTypes": [
+      "gym",
+      "yoga",
+      "cycling"
+    ],
+    "goals": [
+      "general fitness",
+      "mobility"
+    ],
+    "equipment": [
+      "stable chair"
+    ],
+    "skillLevels": [
+      "beginner"
+    ],
+    "contraindications": [],
+    "instructions": "Sit on a stable chair and alternate legs at a comfortable pace.",
+    "category": "cardio",
+    "estimatedMinutes": 6
+  },
+  {
+    "slug": "step-up",
+    "name": "Low Step-up",
+    "difficulty": "intermediate",
+    "muscleGroup": "lower body",
+    "activityTypes": [
+      "gym",
+      "cricket",
+      "football",
+      "basketball"
+    ],
+    "goals": [
+      "strength",
+      "general fitness"
+    ],
+    "equipment": [
+      "low stable step"
+    ],
+    "skillLevels": [
+      "intermediate"
+    ],
+    "contraindications": [
+      "avoid-knee-flexion"
+    ],
+    "instructions": "Use a low stable step and stop if you experience pain or loss of balance.",
+    "category": "strength",
+    "estimatedMinutes": 7
+  },
+  {
+    "slug": "dumbbell-row",
+    "name": "One-arm Dumbbell Row",
+    "difficulty": "intermediate",
+    "muscleGroup": "upper back",
+    "activityTypes": [
+      "gym",
+      "cricket",
+      "badminton",
+      "tennis"
+    ],
+    "goals": [
+      "strength",
+      "general fitness"
+    ],
+    "equipment": [
+      "dumbbell"
+    ],
+    "skillLevels": [
+      "intermediate",
+      "advanced"
+    ],
+    "contraindications": [],
+    "instructions": "Use a stable support and a load that allows controlled movement.",
+    "category": "strength",
+    "estimatedMinutes": 7
+  },
+  {
+    "slug": "overhead-press",
+    "name": "Seated Dumbbell Press",
+    "difficulty": "intermediate",
+    "muscleGroup": "shoulders",
+    "activityTypes": [
+      "gym",
+      "basketball",
+      "swimming"
+    ],
+    "goals": [
+      "strength"
+    ],
+    "equipment": [
+      "dumbbells",
+      "stable chair"
+    ],
+    "skillLevels": [
+      "intermediate",
+      "advanced"
+    ],
+    "contraindications": [
+      "avoid-overhead-movement"
+    ],
+    "instructions": "Use a manageable load and stop if you experience pain.",
+    "category": "strength",
+    "estimatedMinutes": 7
+  },
+  {
+    "slug": "hinge-without-load",
+    "name": "Hip Hinge Practice",
+    "difficulty": "beginner",
+    "muscleGroup": "posterior chain",
+    "activityTypes": [
+      "gym",
+      "cycling",
+      "cricket"
+    ],
+    "goals": [
+      "general fitness",
+      "movement practice"
+    ],
+    "equipment": [],
+    "skillLevels": [
+      "beginner",
+      "intermediate"
+    ],
+    "contraindications": [],
+    "instructions": "Practice a small, comfortable range with no external load.",
+    "category": "mobility",
+    "estimatedMinutes": 6
+  },
+  {
+    "slug": "stationary-cycling",
+    "name": "Stationary Cycling",
+    "difficulty": "beginner",
+    "muscleGroup": "cardiovascular",
+    "activityTypes": [
+      "cycling",
+      "gym"
+    ],
+    "goals": [
+      "general fitness",
+      "weight management"
+    ],
+    "equipment": [
+      "stationary bicycle"
+    ],
+    "skillLevels": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "contraindications": [],
+    "instructions": "Use a comfortable resistance and stop if you feel unwell.",
+    "category": "cardio",
+    "estimatedMinutes": 10
+  }
+]
